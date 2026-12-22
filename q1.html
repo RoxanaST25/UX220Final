@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Post action attribute</title>
+</head>
+<body>
+    <header>
+        <h1>Post action attribute</h1>
+        <p>Both forms use POST to send what you type into the form.
+            The difference is where that information goes. The action attribute
+            gives the browser the address to send it to.</p>
+    </header>
+    <main>
+        <h2>http://localhost:3002/send/</h2>
+        <p>This form might work while I’m testing it on my laptop, but it won’t
+            work for most people visiting my GitHub Pages site. That’s because
+            localhost always refers to the device viewing the page. If a friend
+            opens the site on their phone, the browser looks for a server on
+            their phone that accepts POST requests at /send/ on port 3002.</p>
+
+        <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+        <p>This form can work on GitHub Pages because everyone’s browser sends
+            the information to the same Heroku address over HTTPS. It works as
+            long as the app is online and accepts POST requests at /send/.</p>
+    </main>
+    <footer>
+        <p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>
+            hosts the page, but the form needs a separate server to handle submissions.</p>
+    </footer>
+</body>
+</html>
